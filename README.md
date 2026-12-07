@@ -56,7 +56,7 @@ Developed an Excel dashboard to explore restaurant data using data analysis and 
 
 Created an interactive Power BI dashboard to analyze restaurant performance, customer ratings, pricing patterns, and geographical distribution.
 
-**View / Download:** [Power BI Dashboard]([PASTE_YOUR_GOOGLE_DRIVE_LINK_HERE](https://drive.google.com/file/d/1DrcPRI0FWh3VMoXltvb3GZzlj6FDRu1U/view?usp=drive_link))
+(https://drive.google.com/file/d/1DrcPRI0FWh3VMoXltvb3GZzlj6FDRu1U/view?usp=drive_link)
 
 *Note: The Power BI file is hosted on Google Drive due to GitHub's individual file upload limit.*
 
